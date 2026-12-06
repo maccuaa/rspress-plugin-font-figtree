@@ -44,7 +44,7 @@
     "@fontsource-variable/figtree": "^5.2.8"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@rslib/core": "1.1.0",
     "@rspress/core": "2.1.6",
     "@tsconfig/node-lts": "26.0.1",

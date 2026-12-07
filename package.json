@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "@rslib/core": "1.1.0",
+    "@rslib/core": "1.1.1",
     "@rspress/core": "2.1.6",
     "@tsconfig/node-lts": "26.0.1",
     "@types/node": "26.6.11",

@@ -48,7 +48,7 @@
     "@rslib/core": "1.1.2",
     "@rspress/core": "2.2.0",
     "@tsconfig/node-lts": "26.0.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "rsbuild-plugin-publint": "1.0.0",
     "typescript": "7.0.2"
   },

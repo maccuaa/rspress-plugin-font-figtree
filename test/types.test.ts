@@ -35,15 +35,20 @@ describe("published types", () => {
   });
 
   it("are accepted by Rspress's defineConfig", () => {
-    const tsc = spawnSync(
-      path.join(root, "node_modules/.bin/tsc"),
-      ["--noEmit", "-p", path.join(root, "test/fixture/tsconfig.json")],
+    const check = spawnSync(
+      process.execPath,
+      [
+        "check",
+        "--no-script",
+        "-p",
+        path.join(root, "test/fixture/tsconfig.json"),
+      ],
       { encoding: "utf8" },
     );
 
-    if (tsc.status !== 0) {
+    if (check.status !== 0) {
       throw new Error(
-        `tsc failed with ${tsc.status}\n${tsc.stdout}${tsc.stderr}`,
+        `bun check failed with ${check.status}\n${check.stdout}${check.stderr}`,
       );
     }
   });

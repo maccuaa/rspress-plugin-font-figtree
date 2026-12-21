@@ -57,7 +57,7 @@ bun run build        # Production build
 ### Linting
 
 ```bash
-bun run lint         # Lint with bun lint
+bun run lint         # Lint with bun lint, and check formatting with bun fmt --check
 bun fmt              # Format the code and sort imports
 ```
 

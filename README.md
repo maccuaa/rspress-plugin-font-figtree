@@ -116,7 +116,7 @@ bun run build
 # Run in watch mode
 bun run dev
 
-# Run linting
+# Run linting (also checks formatting)
 bun run lint
 
 # Format the code

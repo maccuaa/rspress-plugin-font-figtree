@@ -15,6 +15,9 @@ newlinesBetween = false
 # Rules that keep what Biome's recommended set checked, where Bun's defaults don't already.
 # Each comment names the Biome rule.
 [lint.rules]
+# Fail on files that bun fmt would change, as biome ci did
+"bun/format" = "error"
+
 # complexity
 "@typescript-eslint/no-extraneous-class" = "warn" # noStaticOnlyClass
 "@typescript-eslint/no-useless-empty-export" = "warn" # noUselessEmptyExport

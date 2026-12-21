@@ -98,6 +98,24 @@ newlinesBetween = false
 "unicorn/no-instanceof-array" = "warn" # useIsArray
 "unicorn/no-thenable" = "error" # noThenProperty
 
+# Off in TypeScript files by default because the type checker reports them; kept because
+# CI doesn't type-check every file, and Biome checked them everywhere
+"constructor-super" = "error" # noInvalidConstructorSuper
+"getter-return" = "error" # useGetterReturn
+"no-class-assign" = "error" # noClassAssign
+"no-const-assign" = "error" # noConstAssign
+"no-dupe-args" = "error" # noDuplicateParameters
+"no-dupe-class-members" = "error" # noDuplicateClassMembers
+"no-dupe-keys" = "error" # noDuplicateObjectKeys
+"no-func-assign" = "error" # noFunctionAssign
+"no-import-assign" = "error" # noImportAssign
+"no-new-native-nonconstructor" = "error" # noInvalidBuiltinInstantiation
+"no-obj-calls" = "error" # noGlobalObjectCalls
+"no-setter-return" = "error" # noSetterReturn
+"no-this-before-super" = "error" # noUnreachableSuper
+"no-unsafe-negation" = "error" # noUnsafeNegation
+"no-with" = "error" # noWith
+
 # Off in TypeScript files by default, but the type checker doesn't fail on unreachable code
 "no-unreachable" = "error" # noUnreachable
 

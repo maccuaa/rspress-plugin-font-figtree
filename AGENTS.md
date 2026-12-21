@@ -11,7 +11,7 @@ This is an Rspress plugin that integrates the Figtree font family into Rspress w
 - **Language**: TypeScript
 - **Build Tool**: Bun (`bun build --dts`)
 - **Package Manager**: npm/bun
-- **Linter/Formatter**: Biome
+- **Linter/Formatter**: Bun (`bun lint`, `bun fmt`)
 - **Testing**: Bun test runner with an Rspress fixture site
 - **Font Source**: @fontsource-variable/figtree
 - **Target Framework**: Rspress 2 (peer dependency `@rspress/core@^2.0.0`)
@@ -29,7 +29,7 @@ This is an Rspress plugin that integrates the Figtree font family into Rspress w
 │   ├── build.test.ts      # Integration test: builds the fixture site with the plugin
 │   ├── types.test.ts      # Checks the published type declarations
 │   └── fixture/           # Minimal Rspress site that imports the built plugin
-├── biome.json             # Biome configuration
+├── bunfig.toml            # Bun configuration (install, lint and format settings)
 ├── tsconfig.json          # TypeScript configuration
 └── package.json           # Package metadata and scripts
 ```
@@ -57,7 +57,8 @@ bun run build        # Production build
 ### Linting
 
 ```bash
-bun run lint         # Run Biome checks
+bun run lint         # Lint with bun lint
+bun fmt              # Format the code and sort imports
 ```
 
 ### Testing
@@ -113,7 +114,7 @@ The plugin (`src/index.ts`) exports a `pluginFontFigtree` function that returns 
 
 ## Coding Standards
 
-- **Style**: Enforced by Biome (see `biome.json`)
+- **Style**: Enforced by `bun lint` and `bun fmt` (see the `[lint]` and `[fmt]` sections of `bunfig.toml`)
 - **TypeScript**: Strict mode enabled
 - **Imports**: Use ESM syntax
 - **Paths**: Use `node:` protocol for Node.js built-ins

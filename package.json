@@ -37,14 +37,13 @@
   "scripts": {
     "build": "bun build ./src/index.ts --outdir dist --target node --packages external --dts && rm -f dist/*.aot.ts",
     "dev": "bun build ./src/index.ts --outdir dist --target node --packages external --dts --watch",
-    "lint": "biome ci .",
+    "lint": "bun lint --no-script",
     "test": "bun run build && bun test"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.2.8"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
     "@rspress/core": "2.2.0",
     "@tsconfig/node-lts": "26.0.1",
     "@types/node": "26.6.12"

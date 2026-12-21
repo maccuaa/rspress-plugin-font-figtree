@@ -37,7 +37,7 @@
   "scripts": {
     "build": "bun build ./src/index.ts --outdir dist --target node --packages external --dts && rm -f dist/*.aot.ts",
     "dev": "bun build ./src/index.ts --outdir dist --target node --packages external --dts --watch",
-    "lint": "bun lint --no-script",
+    "lint": "bun lint --no-script && bun fmt --check",
     "test": "bun run build && bun test"
   },
   "dependencies": {

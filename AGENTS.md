@@ -9,7 +9,7 @@ This is an Rspress plugin that integrates the Figtree font family into Rspress w
 ## Tech Stack
 
 - **Language**: TypeScript
-- **Build Tool**: Rslib
+- **Build Tool**: Bun (`bun build --dts`)
 - **Package Manager**: npm/bun
 - **Linter/Formatter**: Biome
 - **Testing**: Bun test runner with an Rspress fixture site
@@ -30,7 +30,6 @@ This is an Rspress plugin that integrates the Figtree font family into Rspress w
 │   ├── types.test.ts      # Checks the published type declarations
 │   └── fixture/           # Minimal Rspress site that imports the built plugin
 ├── biome.json             # Biome configuration
-├── rslib.config.ts        # Rslib build configuration
 ├── tsconfig.json          # TypeScript configuration
 └── package.json           # Package metadata and scripts
 ```
@@ -81,9 +80,9 @@ The plugin (`src/index.ts`) exports a `pluginFontFigtree` function that returns 
 
 ### Build Configuration
 
-- Uses Rslib for bundling
-- Outputs ESM modules to `dist/`
-- Includes type definitions
+- `bun build --dts` type-checks `src/`, bundles it and writes the type definitions. `--packages external` keeps packages out of the bundle
+- Outputs ESM modules to `dist/`. Bun doesn't lower syntax, so `src/` must only use syntax that Rspress 2's Node.js versions (`^20.19.0 || >=22.12.0`) support
+- Includes type definitions. The build script deletes `dist/index.aot.ts`, which `--dts` also writes until [oven-sh/bun#51167](https://github.com/oven-sh/bun/issues/51167) is fixed
 - Bundles both `dist/` and `static/` directories in published package
 
 ## Common Tasks for AI Agents
@@ -127,11 +126,11 @@ This plugin is covered by an integration test (`test/build.test.ts`, run with `b
 - Checks the emitted font files, preload tags, `@font-face` rules and the `--rp-font-family-base` override
 - Builds the same site with the README's preload override to check it still works
 
-A second test (`test/types.test.ts`) checks that every package imported by the published `dist/index.d.ts` is a declared dependency or peer, and that Rspress's `defineConfig` accepts the plugin.
+A second test (`test/types.test.ts`) checks that every package imported by the published `dist/index.d.ts` is a declared dependency or peer, and that Rspress's `defineConfig` accepts the plugin (type-checked with `bun check`).
 
 Beyond that, it relies on:
 
-- Build-time validation (TypeScript compilation, publint in CI)
+- Build-time validation (type-checking in `bun build --dts`, publint in CI)
 - Runtime testing in actual Rspress projects
 - Rspress 1.x is not supported (stay on `rspress-plugin-font-figtree@1`)
 - No unit test framework is configured

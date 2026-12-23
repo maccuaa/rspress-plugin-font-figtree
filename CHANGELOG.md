@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/maccuaa/rspress-plugin-font-figtree/compare/v2.0.0...v2.1.0) (2026-12-23)
+
+
+### Features
+
+* build with bun build --dts instead of rslib ([e6d6783](https://github.com/maccuaa/rspress-plugin-font-figtree/commit/e6d6783df94f81b8e89169c9a76747d27709ce2e))
+
 ## [2.0.0](https://github.com/maccuaa/rspress-plugin-font-figtree/compare/v1.0.1...v2.0.0) (2026-11-03)
 
 

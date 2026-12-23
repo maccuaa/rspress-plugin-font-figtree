@@ -116,11 +116,17 @@ bun run build
 # Run in watch mode
 bun run dev
 
-# Run linting (also checks formatting)
+# Lint
 bun run lint
 
-# Format the code
-bun fmt
+# Format the code (add --check to only check)
+bun run format
+
+# Apply lint fixes, then format
+bun run fix
+
+# Lint, check formatting and run the integration test, as CI does
+bun run ci
 
 # Run the integration test (builds the plugin, then a fixture Rspress site)
 bun run test

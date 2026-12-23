@@ -57,8 +57,10 @@ bun run build        # Production build
 ### Linting
 
 ```bash
-bun run lint         # Lint with bun lint, and check formatting with bun fmt --check
-bun fmt              # Format the code and sort imports
+bun run lint         # Lint with bun lint
+bun run format       # Format the code and sort imports (bun fmt); add --check to only check
+bun run fix          # Apply lint fixes, then format
+bun run ci           # Lint, check formatting and run the test, as CI does
 ```
 
 ### Testing

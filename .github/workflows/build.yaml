@@ -19,7 +19,5 @@ jobs:
         with:
           node-version: "lts/*"
       - run: bun install --frozen-lockfile
-      - run: bun run lint
-      - run: bun run build
+      - run: bun run ci
       - run: bunx publint
-      - run: bun run test

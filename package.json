@@ -37,8 +37,11 @@
   "scripts": {
     "build": "bun build ./src/index.ts --outdir dist --target node --packages external --dts && rm -f dist/*.aot.ts",
     "dev": "bun build ./src/index.ts --outdir dist --target node --packages external --dts --watch",
-    "lint": "bun lint --no-script && bun fmt --check",
-    "test": "bun run build && bun test"
+    "lint": "bun lint --no-script",
+    "format": "bun fmt",
+    "test": "bun run build && bun test",
+    "fix": "bun run lint --fix && bun run format",
+    "ci": "bun run lint && bun run format --check && bun run test"
   },
   "dependencies": {
     "@fontsource-variable/figtree": "^5.2.8"

@@ -47,7 +47,7 @@
     "@fontsource-variable/figtree": "^5.2.8"
   },
   "devDependencies": {
-    "@rspress/core": "2.2.0",
+    "@rspress/core": "2.2.1",
     "@tsconfig/node-lts": "26.0.1",
     "@types/node": "26.6.12"
   },

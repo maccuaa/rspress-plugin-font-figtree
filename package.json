@@ -44,7 +44,7 @@
     "ci": "bun run lint && bun run format --check && bun run test"
   },
   "dependencies": {
-    "@fontsource-variable/figtree": "^5.2.8"
+    "@fontsource-variable/figtree": "^6.0.0"
   },
   "devDependencies": {
     "@rspress/core": "2.2.1",

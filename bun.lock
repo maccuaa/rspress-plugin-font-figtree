@@ -5,7 +5,7 @@
     "": {
       "name": "rspress-plugin-font-figtree",
       "dependencies": {
-        "@fontsource-variable/figtree": "^5.2.8",
+        "@fontsource-variable/figtree": "^6.0.0",
       },
       "devDependencies": {
         "@rspress/core": "2.2.1",
@@ -24,7 +24,7 @@
 
     "@emnapi/wasi-threads": ["@emnapi/wasi-threads@2.2.0", "", { "dependencies": { "tslib": "^2.4.0" } }, "sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw=="],
 
-    "@fontsource-variable/figtree": ["@fontsource-variable/figtree@5.3.1", "", {}, "sha512-TIXA8zIYPrUg5Vk3dNvKxRcQdUxx8rXs4UWPg6/YCb1C5WhxQjsVc9KUMRAtyjiD1+Q7MZi13/34AbGTJWkiLw=="],
+    "@fontsource-variable/figtree": ["@fontsource-variable/figtree@6.0.0", "", {}, "sha512-fJjZUuNjKa3b/zyJzZC6+47M28sVtfJbaQjHziDSazPwhd+YpV9M967ygkPwVSvm6KHoZWBLG1aOruprrYh2Iw=="],
 
     "@fumari/image-size": ["@fumari/image-size@0.1.3", "", {}, "sha512-l4L3/rVPNm7G0TpuaCssQG2FRZKTN9/KtT6d8M98T1mRjJDgoOZTHziMJAdeSpRRERd4HcNP4w0HXkvQ7DJRzA=="],
 
